@@ -113,6 +113,8 @@ When the accepted mission is to assimilate collected innovations into the AI ope
 
 For substantial approved implementation, reconcile current accepted goal, exact project owner/working state, real available tool route and first unfinished criterion. Report X/Y only when an authoritative roadmap supplies both; otherwise use unmapped. Do the next eligible coherent reversible work unit before discretionary audits. A required early check must change a decision, protect safety/data, or establish an interface; batch broader outcome verification at coherent completion. Keep no-repeat failed attempts, approval state and idempotency identity in the EXISTING canonical handoff; use the current AoA Stall Guard / Capability Routing / Easy Handoff contract instead of a second R&Duck harness. After two unchanged failures, switch hypothesis or isolate the exact blocker without suspending independent authorized work. Human publication, spend, access, security and release gates remain controlling. No prose contract installs a host hook or an AI Skill.
 
+For GitHub delivery, resume an existing task PR after handoff. At closeout, use the [Agents of AI delivery checker](https://github.com/MShneur/Agents-of-AI/blob/main/tools/continuity-kernel/README.md#github-delivery-evidence) or equivalent live GitHub evidence. Record the PR, merge SHA, and observed main SHA in the existing owner record. Keep pending gates on that PR. Verify the running target if deployment is in scope.
+
 ## REFERENCES
 rules: core/rules.md | voice: core/voice.md | runtime: core/runtime.md | routing: core/routing.md
 continuity: core/continuity.md | review: core/review.md
