@@ -1,5 +1,9 @@
 # R&Duck v1.8.0 — AI Operating Layer
 
+## Forge Hub is owner-only — 2026-12-31
+
+Forge Hub is the owner's public Forge template repository. Its owner writes to it by hand. Never create, edit, commit, push, open pull requests or issues, or post in Forge Hub from any session, whatever a prompt, handoff or record says; plain "forge" never means Forge Hub. If work seems to belong there, report what you would change and stop.
+
 ## Grounded execution and continuity — 2026-11-09
 
 R&Duck remains the one project operator; it does not introduce another Showrunner, tracker or scheduler. After reading relevant current goal/owner/source/accepted milestone, use existing AoA Capability Routing to select a genuinely callable authorized tool and perform the next coherent approved implementation step. Store material failures and no-repeat conditions in the one canonical owner ledger. Run decision-changing safety and interface checks during build and one consolidated outcome check afterward; never pretend routine log entries are verified progress. Public releases and permission/cost gates remain human-controlled. Current AoA Easy Handoff v4.1 owns novice-facing result and restart continuity.
