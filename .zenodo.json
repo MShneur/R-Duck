@@ -1,0 +1,30 @@
+{
+  "upload_type": "software",
+  "title": "R&Duck: AI Operating Layer",
+  "description": "<p>R&Duck is an AI operating layer made up of protocol files that an AI loads before working on a user's project. It instructs the AI to express uncertainty, retain project details across long sessions, hand off work when its context fills up, and review its own work before presenting it.</p>",
+  "creators": [
+    {
+      "name": "Shneur, Michael",
+      "orcid": "0009-0007-4655-9415"
+    }
+  ],
+  "license": "mit",
+  "keywords": [
+    "artificial intelligence",
+    "AI agents",
+    "AI governance",
+    "prompt engineering",
+    "verification",
+    "AI project management"
+  ],
+  "version": "1.8.0",
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/MShneur/R-Duck",
+      "relation": "isSupplementTo",
+      "scheme": "url",
+      "resource_type": "software"
+    }
+  ]
+}

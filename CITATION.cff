@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "R&Duck: AI Operating Layer"
+abstract: "R&Duck is an AI operating layer made up of protocol files that an AI loads before working on a user's project. It instructs the AI to express uncertainty, retain project details across long sessions, hand off work when its context fills up, and review its own work before presenting it."
+authors:
+  - given-names: Michael
+    family-names: Shneur
+    orcid: "https://orcid.org/0009-0007-4655-9415"
+repository-code: "https://github.com/MShneur/R-Duck"
+url: "https://github.com/MShneur/R-Duck"
+license: MIT
+keywords:
+  - "artificial intelligence"
+  - "AI agents"
+  - "AI governance"
+  - "prompt engineering"
+  - "verification"
+  - "AI project management"
+version: "1.8.0"
+# PLACEHOLDER: replace with the actual publication date before releasing.
+date-released: 2027-01-01
