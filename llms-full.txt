@@ -1650,7 +1650,7 @@ Iteratively constructed documents develop contradictions between sections.
 Before output, verify that:
 - factual claims are consistent across all sections,
 - no section implies knowledge or awareness contradicted elsewhere,
-- terms of art are used consistently (patient = Irena, not "the patient" in some sections),
+- terms of art are used consistently (patient = Pat, not "the patient" in some sections),
 - no vestigial language from earlier drafts survives if it contradicts current framing.
 
 Test: Read sections 1 and N together. Do they tell the same story?
